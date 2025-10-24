@@ -1,0 +1,15 @@
+{
+  "name": "speed-demon",
+  "version": "1.0.0",
+  "description": "Standalone, high-concurrency fast collector to compare against the existing backend pipeline.",
+  "main": "run-comparison.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}

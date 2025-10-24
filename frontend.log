@@ -1,0 +1,15 @@
+
+> vite_react_shadcn_ts@0.0.0 dev
+> vite --host 0.0.0.0 --port 8766
+
+
+  VITE v5.4.10  ready in 144 ms
+
+  ➜  Local:   http://localhost:8766/
+  ➜  Network: http://10.0.1.40:8766/
+  ➜  Network: http://10.0.1.45:8766/
+  ➜  Network: http://10.211.55.2:8766/
+  ➜  Network: http://10.37.129.2:8766/
+Browserslist: browsers data (caniuse-lite) is 13 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
